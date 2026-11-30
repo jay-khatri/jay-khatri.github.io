@@ -10,6 +10,7 @@
     />
     <link rel="stylesheet" href="blurry-load.min.css" />
     <script src="blurry-load.min.js"></script>
+    <script src="face.js" defer></script>
     <script>
       document.addEventListener("DOMContentLoaded", function () {
         const blurryImageLoad = new BlurryImageLoad();
@@ -95,11 +96,18 @@
 
   <body>
     <div class="content">
-      <img
-        class="profile-pic blurry-load"
-        src="static/small-profile.png"
-        data-large="static/profile.png"
-      />
+      <div
+        class="profile-frame"
+        data-photo="static/profile-1024.jpg"
+        data-depth="static/profile-depth.png"
+      >
+        <img
+          class="profile-pic blurry-load"
+          src="static/small-profile.png"
+          data-large="static/profile.png"
+          alt="Jay Khatri"
+        />
+      </div>
       <h3>Current</h3>
 
       <p>I currently run the Observability business at LaunchDarkly<a href="#links"><sup>[1]</sup></a>. 
